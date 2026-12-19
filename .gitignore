@@ -7,6 +7,7 @@
 !/ThermalBench/
 !/dir/
 !/isolation/
+!/assets/
 
 # The top-level ThermalBench is the clean source used to make workspaces.
 # Data, weights, generated output and historical-result figures stay local.

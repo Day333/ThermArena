@@ -14,12 +14,9 @@
 
 ThermArena is a protocol for automating thermal model development in advanced packaging. Researchers set the objective, the data access, and an active-time budget. AI agents in the Codex CLI propose hypotheses, run experiments, and freeze one model. An independent evaluator then tests that model on held-out fields and unseen packages and retrains its recipe on related tasks.
 
-```mermaid
-flowchart LR
-    R["Researchers<br/>objective · data · time budget"] --> A["AI agents<br/>hypothesis → experiment → decision"]
-    A -->|"freeze"| F["Frozen model"]
-    F --> E["Independent evaluator<br/>held-out S4 · unseen S5 · retraining on S1–S3"]
-```
+<p align="center">
+  <img src="assets/framework.png" alt="ThermArena overview" width="100%">
+</p>
 
 This repository contains the research harness, the task prompts, and the [OpenTherm](https://github.com/Day333/OpenTherm) benchmark code given to the agents.
 
