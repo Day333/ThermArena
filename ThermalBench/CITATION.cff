@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "IC-ThermBench: An Open, Progressive Benchmark for Generalizable 2.5D/3D-IC Thermal Learning"
+abstract: >-
+  An open thermal-learning benchmark with progressive physical support, unified
+  splits and metrics, and case-disjoint structural out-of-distribution evaluation.
+  The released code evaluates eight convolutional, neural-operator, and PDE
+  foundation-model baselines across four generator-backed scopes and supports
+  training, evaluation, and few-shot adaptation from one entry point.
+authors:
+  - given-names: David
+    family-names: Hang
+  - given-names: Wenkai
+    family-names: Yang
+  - given-names: Kuiye
+    family-names: Ding
+  - given-names: Haiyang
+    family-names: Xin
+  - given-names: Jacky
+    family-names: Wei
+repository-code: "https://github.com/Day333/ThermalBench"
+url: "https://arxiv.org/abs/2608.23977"
+doi: 10.5281/zenodo.21992816
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21992816
+    description: Concept DOI, always resolves to the latest version
+license: MIT
+version: 1.0.0
+date-released: 2026-08-18
+keywords:
+  - benchmark
+  - neural operator
+  - thermal simulation
+  - 3D-IC
+  - scientific machine learning
+  - out-of-distribution generalization

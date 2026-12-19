@@ -1,0 +1,49 @@
+# Explicit allowlist: experiments produce large and sometimes private files.
+# Add new public source paths deliberately instead of tracking all new files.
+/*
+!/.gitignore
+!/README.md
+!/THERMALBENCH_NOTICE.md
+!/ThermalBench/
+!/dir/
+!/isolation/
+
+# The top-level ThermalBench is the clean source used to make workspaces.
+# Data, weights, generated output and historical-result figures stay local.
+/ThermalBench/assets/
+/ThermalBench/datasets/
+/ThermalBench/pretrained/
+/ThermalBench/checkpoints/
+/ThermalBench/logs/
+/ThermalBench/results/
+/ThermalBench/eval_outputs/
+/ThermalBench/wandb/
+
+# Task definitions and a portable server example are public. The live server
+# profile, benchmark ledger, and post-run prompts are local to this install.
+/dir/*
+!/dir/task_description_*.md
+!/dir/server_usage.example.md
+/dir/task_description_*_diagnostic.md
+
+# Keep only the source needed to prepare and enforce the research data views.
+# Generated views can contain copies of dataset tensors and must never be Git
+# objects, including their manifest or sealed-label files.
+/isolation/*
+!/isolation/README.md
+!/isolation/*.py
+!/isolation/*.sh
+!/isolation/heldout_results_sealed.md
+
+# Server-specific PBS bridge and its test stay local.
+/isolation/pbs_bridge.py
+/isolation/test_pbs_bridge.py
+/isolation/watch_*
+
+# Local material for paper drafting, including analysis, data and figures.
+/paper_need/
+
+# Applies to source and to any newly allowlisted directory.
+**/__pycache__/
+*.py[cod]
+.DS_Store
